@@ -1,0 +1,330 @@
+# .htaccess Configuration for Arodx Agency Website
+# Handles URL rewriting, security, caching, and performance optimization
+
+# Enable RewriteEngine
+RewriteEngine On
+
+# Security Headers via .htaccess (backup to PHP headers)
+<IfModule mod_headers.c>
+    # Security headers
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    
+    # Remove server information
+    Header unset Server
+    Header unset X-Powered-By
+    
+    # HSTS (HTTP Strict Transport Security) - Enable for HTTPS sites
+    # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>
+
+# Hide sensitive files and directories
+<FilesMatch "^(\.htaccess|\.env|composer\.(json|lock)|package\.(json|lock)|\.git.*|README\.md|LICENSE)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Protect PHP configuration files
+<FilesMatch "^(php\.ini|\.user\.ini)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Protect log files
+<FilesMatch "\.(log|txt)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Block access to PHP directory for direct access
+<Directory "php/">
+    Order Allow,Deny
+    Deny from all
+</Directory>
+
+# Disable directory browsing
+Options -Indexes
+
+# Disable server signature
+ServerSignature Off
+
+# Main routing - Send all requests to server.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ server.php [QSA,L]
+
+# Handle specific file extensions directly if they exist
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} \.(css|js|html|ico|svg|xml|txt)$
+RewriteRule ^(.*)$ - [L]
+
+# Force HTTPS (uncomment if SSL is available)
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Remove trailing slashes except for root
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} ^(.+)/$
+RewriteRule ^(.+)/$ $1 [R=301,L]
+
+# Redirect common variations to canonical URLs
+RewriteRule ^home$ / [R=301,L]
+RewriteRule ^index/?$ / [R=301,L]
+
+# Handle www redirection (choose one)
+# Option 1: Redirect www to non-www
+# RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+# RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+# Option 2: Redirect non-www to www
+# RewriteCond %{HTTP_HOST} !^www\. [NC]
+# RewriteCond %{HTTP_HOST} !^localhost [NC]
+# RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
+
+# Caching Configuration
+<IfModule mod_expires.c>
+    ExpiresActive on
+    
+    # HTML files (no cache)
+    ExpiresByType text/html "access plus 0 seconds"
+    
+    # CSS and JS files
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    
+    # Images
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # Fonts
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+    
+    # Other files
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType application/json "access plus 0 seconds"
+    ExpiresByType application/xml "access plus 0 seconds"
+    ExpiresByType text/xml "access plus 0 seconds"
+</IfModule>
+
+# Cache-Control headers
+<IfModule mod_headers.c>
+    # HTML files - no cache
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+    
+    # CSS and JS files - long cache
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    
+    # Images - medium cache
+    <FilesMatch "\.(png|jpg|jpeg|gif|webp)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    
+    # SVG and fonts - long cache
+    <FilesMatch "\.(svg|ico|woff|woff2|ttf|eot)$">
+        Header set Cache-Control "public, max-age=31536000"
+    </FilesMatch>
+    
+    # API responses - no cache
+    <FilesMatch "\.php$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+# Compression (Gzip)
+<IfModule mod_deflate.c>
+    # Compress HTML, CSS, JavaScript, Text, XML and fonts
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+    AddOutputFilterByType DEFLATE application/x-font
+    AddOutputFilterByType DEFLATE application/x-font-opentype
+    AddOutputFilterByType DEFLATE application/x-font-otf
+    AddOutputFilterByType DEFLATE application/x-font-truetype
+    AddOutputFilterByType DEFLATE application/x-font-ttf
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE font/opentype
+    AddOutputFilterByType DEFLATE font/otf
+    AddOutputFilterByType DEFLATE font/ttf
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE image/x-icon
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/xml
+    
+    # Remove browser bugs (only needed for old browsers)
+    BrowserMatch ^Mozilla/4 gzip-only-text/html
+    BrowserMatch ^Mozilla/4\.0[678] no-gzip
+    BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+    Header append Vary User-Agent
+</IfModule>
+
+# ETags
+<IfModule mod_headers.c>
+    Header unset ETag
+</IfModule>
+FileETag None
+
+# UTF-8 encoding
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .css .js .xml .json .rss .atom
+
+# MIME types
+<IfModule mod_mime.c>
+    # Web fonts
+    AddType application/font-woff woff
+    AddType application/font-woff2 woff2
+    AddType application/vnd.ms-fontobject eot
+    AddType font/truetype ttf
+    AddType font/opentype otf
+    
+    # Audio/Video
+    AddType audio/mp4 m4a f4a f4b
+    AddType audio/ogg oga ogg
+    AddType video/mp4 mp4 m4v f4v f4p
+    AddType video/ogg ogv
+    AddType video/webm webm
+    
+    # SVG
+    AddType image/svg+xml svg svgz
+    AddEncoding gzip svgz
+    
+    # Web application files
+    AddType application/x-web-app-manifest+json webapp
+    AddType text/cache-manifest appcache manifest
+    AddType text/x-component htc
+    
+    # Other
+    AddType application/json json
+    AddType application/ld+json jsonld
+</IfModule>
+
+# Block bad bots and scrapers
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Block bots by user agent
+    RewriteCond %{HTTP_USER_AGENT} (alexia|alexa|majestic|mj12bot|seokicks|sistrix) [NC]
+    RewriteRule .* - [F,L]
+    
+    # Block empty user agents
+    RewriteCond %{HTTP_USER_AGENT} ^$ [OR]
+    RewriteCond %{HTTP_USER_AGENT} ^(-|<|>)$
+    RewriteRule .* - [F,L]
+    
+    # Block common exploit attempts
+    RewriteCond %{QUERY_STRING} (eval\(|exec\(|union.*select|insert.*into|delete.*from) [NC]
+    RewriteRule .* - [F,L]
+    
+    # Block file injection attacks
+    RewriteCond %{QUERY_STRING} [a-zA-Z0-9_]=http:// [OR]
+    RewriteCond %{QUERY_STRING} [a-zA-Z0-9_]=(\.\.//?)+ [OR]
+    RewriteCond %{QUERY_STRING} [a-zA-Z0-9_]=/([a-z0-9_.]//?)+ [NC]
+    RewriteRule .* - [F,L]
+    
+    # Block SQL injection
+    RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+    RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} ^.*(\[|\]|\(|\)|<|>|ê|"|;|\?|\*|=$).* [NC]
+    RewriteRule .* - [F,L]
+</IfModule>
+
+# Prevent access to sensitive files
+<Files ~ "^.*\.([Ll][Oo][Gg])$">
+    Order allow,deny
+    Deny from all
+    Satisfy All
+</Files>
+
+# Rate limiting (if mod_rewrite is available)
+<IfModule mod_rewrite.c>
+    # This is a basic rate limiting - for production use fail2ban or similar
+    RewriteEngine On
+    
+    # Limit requests to contact form
+    RewriteCond %{REQUEST_URI} ^/contact$ [NC]
+    RewriteCond %{REQUEST_METHOD} POST [NC]
+    # Additional rate limiting logic would need external tools
+</IfModule>
+
+# Error pages (optional - customize as needed)
+ErrorDocument 404 /server.php
+ErrorDocument 403 /server.php
+ErrorDocument 500 /server.php
+
+# PHP Configuration (if allowed)
+<IfModule mod_php8.c>
+    php_value max_execution_time 30
+    php_value max_input_time 30
+    php_value memory_limit 128M
+    php_value post_max_size 8M
+    php_value upload_max_filesize 8M
+    php_flag display_errors Off
+    php_flag log_errors On
+    php_value error_log error.log
+</IfModule>
+
+# Alternative for PHP 7.4
+<IfModule mod_php7.c>
+    php_value max_execution_time 30
+    php_value max_input_time 30
+    php_value memory_limit 128M
+    php_value post_max_size 8M
+    php_value upload_max_filesize 8M
+    php_flag display_errors Off
+    php_flag log_errors On
+    php_value error_log error.log
+</IfModule>
+
+# Prevent access to version control directories
+<IfModule mod_alias.c>
+    RedirectMatch 404 /\.git
+    RedirectMatch 404 /\.svn
+    RedirectMatch 404 /\.hg
+</IfModule>
+
+# Additional security for specific directories
+<Directory "css/">
+    <FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|jsp|asp|sh|cgi)$">
+        Order Allow,Deny
+        Deny from all
+    </FilesMatch>
+</Directory>
+
+<Directory "js/">
+    <FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|jsp|asp|sh|cgi)$">
+        Order Allow,Deny
+        Deny from all
+    </FilesMatch>
+</Directory>
+
+# Optimize cookie security (if cookies are used)
+<IfModule mod_headers.c>
+    Header edit Set-Cookie ^(.*)$ "$1; HttpOnly; Secure; SameSite=Strict"
+</IfModule>
+
+# Final catch-all rule for clean URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ server.php?url=$1 [QSA,L]

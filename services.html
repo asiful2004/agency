@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional WordPress development services by Arodx Agency. Expert WooCommerce, SEO, security, and web hosting solutions.">
+    <meta name="keywords" content="WordPress development, WooCommerce, SEO optimization, website security, web hosting, digital services">
+    
+    <title>Our Services - Arodx Agency | WordPress Development & Digital Solutions</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzY2MzNGRiIvPgo8cGF0aCBkPSJNOCAxMkgxNkwyNCAxMkwyMCAyMEgxMkw4IDIwVjEyWiIgZmlsbD0id2hpdGUiLz4KPHN2Zz4K">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code"></i>
+                <span>Arodx Agency</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2 px-3" href="contact.html">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h1 class="page-title">Our Services</h1>
+                    <p class="page-subtitle">
+                        Comprehensive digital solutions to elevate your online presence 
+                        and drive business growth with expert WordPress development.
+                    </p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Services</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fab fa-wordpress"></i>
+                        </div>
+                        <h4>WordPress Development</h4>
+                        <p>Custom WordPress websites with modern design and optimal performance.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Custom Theme Development</li>
+                            <li><i class="fas fa-check"></i> Plugin Integration</li>
+                            <li><i class="fas fa-check"></i> Performance Optimization</li>
+                            <li><i class="fas fa-check"></i> Mobile Responsive Design</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$1,299</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h4>WooCommerce Stores</h4>
+                        <p>Professional e-commerce solutions with secure payment integration.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Payment Gateway Setup</li>
+                            <li><i class="fas fa-check"></i> Inventory Management</li>
+                            <li><i class="fas fa-check"></i> Custom Product Pages</li>
+                            <li><i class="fas fa-check"></i> Order Management System</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$2,499</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>SEO Optimization</h4>
+                        <p>Comprehensive SEO strategies to improve search rankings.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Keyword Research & Analysis</li>
+                            <li><i class="fas fa-check"></i> On-Page SEO Optimization</li>
+                            <li><i class="fas fa-check"></i> Technical SEO Audit</li>
+                            <li><i class="fas fa-check"></i> Monthly Performance Reports</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$599/mo</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Website Security</h4>
+                        <p>Advanced security solutions to protect your website from threats.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Malware Scanning & Removal</li>
+                            <li><i class="fas fa-check"></i> Firewall Configuration</li>
+                            <li><i class="fas fa-check"></i> Security Monitoring</li>
+                            <li><i class="fas fa-check"></i> Regular Security Updates</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$299/mo</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Web Hosting</h4>
+                        <p>Reliable and fast web hosting with 99.9% uptime guarantee.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> SSD Storage & CDN</li>
+                            <li><i class="fas fa-check"></i> SSL Certificates Included</li>
+                            <li><i class="fas fa-check"></i> Daily Automated Backups</li>
+                            <li><i class="fas fa-check"></i> 24/7 Technical Support</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$49/mo</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-overview-card">
+                        <div class="service-icon">
+                            <i class="fas fa-medkit"></i>
+                        </div>
+                        <h4>Website Recovery</h4>
+                        <p>Expert recovery services for hacked or compromised websites.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Complete Malware Cleanup</li>
+                            <li><i class="fas fa-check"></i> Data Recovery & Restoration</li>
+                            <li><i class="fas fa-check"></i> Security Reinforcement</li>
+                            <li><i class="fas fa-check"></i> Future Protection Setup</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-from">Starting from</span>
+                            <span class="price-amount">$499</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Service Sections -->
+    
+    <!-- WordPress Development Section -->
+    <section class="service-detail-section py-5 bg-light" id="wordpress-development">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="service-detail-content">
+                        <h2 class="service-detail-title">WordPress Development</h2>
+                        <p class="service-detail-description">
+                            Transform your digital presence with our expert WordPress development services. 
+                            We create custom, high-performance websites that are not only visually stunning 
+                            but also optimized for search engines and user experience.
+                        </p>
+                        
+                        <div class="service-features-detailed">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-paint-brush"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>Custom Theme Development</h5>
+                                    <p>Unique, brand-focused themes built from scratch to match your vision and requirements.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>Responsive Design</h5>
+                                    <p>Mobile-first approach ensuring perfect display across all devices and screen sizes.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>Performance Optimization</h5>
+                                    <p>Fast-loading websites optimized for speed, Core Web Vitals, and search engines.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-cta">
+                            <a href="contact.html" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-rocket me-2"></i>Start Your Project
+                            </a>
+                            <a href="portfolio.html" class="btn btn-outline-primary btn-lg">
+                                <i class="fas fa-eye me-2"></i>View Examples
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="service-detail-image">
+                        <div class="service-mockup">
+                            <div class="mockup-content">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-body">
+                                    <div class="code-lines">
+                                        <div class="code-line wordpress"></div>
+                                        <div class="code-line php"></div>
+                                        <div class="code-line css"></div>
+                                        <div class="code-line js"></div>
+                                    </div>
+                                    <div class="wordpress-icon">
+                                        <i class="fab fa-wordpress"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WooCommerce Section -->
+    <section class="service-detail-section py-5" id="woocommerce-development">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+                    <div class="service-detail-content">
+                        <h2 class="service-detail-title">WooCommerce E-commerce</h2>
+                        <p class="service-detail-description">
+                            Build a powerful online store with our comprehensive WooCommerce development services. 
+                            From simple product catalogs to complex multi-vendor marketplaces, we create 
+                            e-commerce solutions that drive sales and enhance customer experience.
+                        </p>
+                        
+                        <div class="service-process">
+                            <h4>Our E-commerce Process</h4>
+                            <div class="process-steps">
+                                <div class="process-step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h6>Store Planning</h6>
+                                        <p>Analyze requirements, plan architecture, and design user flow.</p>
+                                    </div>
+                                </div>
+                                <div class="process-step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h6>Development</h6>
+                                        <p>Build custom store with payment gateways and inventory management.</p>
+                                    </div>
+                                </div>
+                                <div class="process-step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h6>Testing & Launch</h6>
+                                        <p>Thorough testing, optimization, and successful launch with support.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-cta">
+                            <a href="contact.html" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-shopping-cart me-2"></i>Build Your Store
+                            </a>
+                            <a href="portfolio.html" class="btn btn-outline-primary btn-lg">
+                                <i class="fas fa-store me-2"></i>View Stores
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <div class="service-detail-image">
+                        <div class="ecommerce-features">
+                            <div class="feature-card">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Secure Payments</span>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-boxes"></i>
+                                <span>Inventory Mgmt</span>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Analytics</span>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-shipping-fast"></i>
+                                <span>Shipping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Services Section -->
+    <section class="service-detail-section py-5 bg-light" id="seo-optimization">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="service-detail-content">
+                        <h2 class="service-detail-title">SEO Optimization</h2>
+                        <p class="service-detail-description">
+                            Boost your website's visibility and drive organic traffic with our comprehensive 
+                            SEO optimization services. We use proven strategies and the latest SEO techniques 
+                            to improve your search engine rankings and online presence.
+                        </p>
+                        
+                        <div class="seo-metrics">
+                            <div class="metric-item">
+                                <div class="metric-value">250%</div>
+                                <div class="metric-label">Average Traffic Increase</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-value">90%</div>
+                                <div class="metric-label">Keyword Ranking Improvement</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-value">60%</div>
+                                <div class="metric-label">Conversion Rate Boost</div>
+                            </div>
+                        </div>
+                        
+                        <div class="seo-services">
+                            <h4>SEO Services Include:</h4>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="seo-service-item">
+                                        <i class="fas fa-search"></i>
+                                        <span>Keyword Research</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="seo-service-item">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span>Content Optimization</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="seo-service-item">
+                                        <i class="fas fa-link"></i>
+                                        <span>Link Building</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="seo-service-item">
+                                        <i class="fas fa-chart-bar"></i>
+                                        <span>Performance Tracking</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-cta">
+                            <a href="contact.html" class="btn btn-primary btn-lg">
+                                <i class="fas fa-search me-2"></i>Improve Your Rankings
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="service-detail-image">
+                        <div class="seo-chart">
+                            <div class="chart-header">
+                                <h5>SEO Performance</h5>
+                                <span class="chart-period">Last 6 Months</span>
+                            </div>
+                            <div class="chart-body">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="height: 30%"></div>
+                                    <div class="chart-bar" style="height: 45%"></div>
+                                    <div class="chart-bar" style="height: 60%"></div>
+                                    <div class="chart-bar" style="height: 75%"></div>
+                                    <div class="chart-bar" style="height: 85%"></div>
+                                    <div class="chart-bar" style="height: 100%"></div>
+                                </div>
+                                <div class="chart-labels">
+                                    <span>Jan</span>
+                                    <span>Feb</span>
+                                    <span>Mar</span>
+                                    <span>Apr</span>
+                                    <span>May</span>
+                                    <span>Jun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">Transparent Pricing</h2>
+                    <p class="section-subtitle">
+                        Choose the perfect plan for your business needs. All packages include 
+                        ongoing support and maintenance.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Starter</h4>
+                            <div class="pricing-price">
+                                <span class="price-currency">$</span>
+                                <span class="price-amount">1,299</span>
+                                <span class="price-period">One-time</span>
+                            </div>
+                            <p class="pricing-description">Perfect for small businesses and startups</p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Custom WordPress Website</li>
+                                <li><i class="fas fa-check"></i> Responsive Design</li>
+                                <li><i class="fas fa-check"></i> Basic SEO Setup</li>
+                                <li><i class="fas fa-check"></i> Contact Form Integration</li>
+                                <li><i class="fas fa-check"></i> Social Media Integration</li>
+                                <li><i class="fas fa-check"></i> 30 Days Support</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="contact.html" class="btn btn-outline-primary w-100">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h4>Professional</h4>
+                            <div class="pricing-price">
+                                <span class="price-currency">$</span>
+                                <span class="price-amount">2,499</span>
+                                <span class="price-period">One-time</span>
+                            </div>
+                            <p class="pricing-description">Ideal for growing businesses and e-commerce</p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Everything in Starter</li>
+                                <li><i class="fas fa-check"></i> WooCommerce Store Setup</li>
+                                <li><i class="fas fa-check"></i> Payment Gateway Integration</li>
+                                <li><i class="fas fa-check"></i> Advanced SEO Optimization</li>
+                                <li><i class="fas fa-check"></i> Custom Plugin Development</li>
+                                <li><i class="fas fa-check"></i> 90 Days Support</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="contact.html" class="btn btn-primary w-100">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Enterprise</h4>
+                            <div class="pricing-price">
+                                <span class="price-currency">$</span>
+                                <span class="price-amount">4,999</span>
+                                <span class="price-period">One-time</span>
+                            </div>
+                            <p class="pricing-description">Complete solution for large businesses</p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Everything in Professional</li>
+                                <li><i class="fas fa-check"></i> Multi-vendor Marketplace</li>
+                                <li><i class="fas fa-check"></i> Advanced Security Features</li>
+                                <li><i class="fas fa-check"></i> Performance Optimization</li>
+                                <li><i class="fas fa-check"></i> Custom API Development</li>
+                                <li><i class="fas fa-check"></i> 12 Months Support</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="contact.html" class="btn btn-outline-primary w-100">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h2 class="cta-title">Ready to Transform Your Business?</h2>
+                    <p class="cta-subtitle">
+                        Let's discuss your project requirements and create a custom solution 
+                        that drives results for your business.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-comments me-2"></i>Get Free Consultation
+                        </a>
+                        <a href="portfolio.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-eye me-2"></i>View Our Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h5 class="footer-title">
+                            <i class="fas fa-code me-2"></i>Arodx Agency
+                        </h5>
+                        <p class="footer-description">
+                            Professional WordPress development and digital solutions. 
+                            We create stunning, high-performance websites that drive results.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Services</h6>
+                        <ul class="footer-links">
+                            <li><a href="services.html">WordPress Development</a></li>
+                            <li><a href="services.html">WooCommerce Stores</a></li>
+                            <li><a href="services.html">SEO Optimization</a></li>
+                            <li><a href="services.html">Website Security</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Company</h6>
+                        <ul class="footer-links">
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Get In Touch</h6>
+                        <div class="contact-info">
+                            <p class="contact-item">
+                                <i class="fas fa-envelope me-2"></i>
+                                info@arodx.com
+                            </p>
+                            <p class="contact-item">
+                                <i class="fas fa-phone me-2"></i>
+                                +1 (555) 123-4567
+                            </p>
+                            <p class="contact-item">
+                                <i class="fas fa-map-marker-alt me-2"></i>
+                                123 Business Ave, City, State 12345
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="footer-copyright">
+                        &copy; 2024 Arodx Agency. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-links-inline">
+                        <a href="#" class="footer-link">Privacy Policy</a>
+                        <a href="#" class="footer-link">Terms of Service</a>
+                        <a href="#" class="footer-link">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Arodx Agency's portfolio of WordPress websites, WooCommerce stores, and digital solutions. See our latest projects and success stories.">
+    <meta name="keywords" content="portfolio, WordPress projects, WooCommerce stores, web design examples, case studies">
+    
+    <title>Portfolio - Arodx Agency | Our WordPress & Web Development Projects</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzY2MzNGRiIvPgo8cGF0aCBkPSJNOCAxMkgxNkwyNCAxMkwyMCAyMEgxMkw4IDIwVjEyWiIgZmlsbD0id2hpdGUiLz4KPHN2Zz4K">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code"></i>
+                <span>Arodx Agency</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2 px-3" href="contact.html">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h1 class="page-title">Our Portfolio</h1>
+                    <p class="page-subtitle">
+                        Explore our latest projects and see how we've helped businesses 
+                        achieve their digital goals with innovative solutions.
+                    </p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Portfolio</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter py-3 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="filter-tabs text-center" data-aos="fade-up">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="wordpress">WordPress</button>
+                        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                        <button class="filter-btn" data-filter="corporate">Corporate</button>
+                        <button class="filter-btn" data-filter="creative">Creative</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid py-5">
+        <div class="container">
+            <div class="row g-4" id="portfolioGrid">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce wordpress" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ecommerce">
+                                <i class="fas fa-shopping-cart"></i>
+                                <div class="placeholder-text">
+                                    <h5>TechStore Pro</h5>
+                                    <p>Modern Electronics Store</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>TechStore Pro</h5>
+                                    <p class="portfolio-category">E-commerce • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">WooCommerce</span>
+                                        <span class="tech-tag">Payment Gateway</span>
+                                        <span class="tech-tag">Inventory System</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="techstore">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>TechStore Pro</h6>
+                            <span class="portfolio-category">E-commerce Store</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="corporate wordpress" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder corporate">
+                                <i class="fas fa-building"></i>
+                                <div class="placeholder-text">
+                                    <h5>FinanceMax</h5>
+                                    <p>Corporate Financial Services</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>FinanceMax Corporation</h5>
+                                    <p class="portfolio-category">Corporate • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">Custom Theme</span>
+                                        <span class="tech-tag">Advanced SEO</span>
+                                        <span class="tech-tag">Multi-language</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="financemax">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>FinanceMax Corporation</h6>
+                            <span class="portfolio-category">Corporate Website</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="creative wordpress" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder creative">
+                                <i class="fas fa-palette"></i>
+                                <div class="placeholder-text">
+                                    <h5>ArtStudio</h5>
+                                    <p>Creative Agency Portfolio</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>ArtStudio Creative</h5>
+                                    <p class="portfolio-category">Creative • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">Portfolio Gallery</span>
+                                        <span class="tech-tag">Animation Effects</span>
+                                        <span class="tech-tag">Contact Forms</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="artstudio">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>ArtStudio Creative</h6>
+                            <span class="portfolio-category">Creative Portfolio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce wordpress" data-aos="fade-up" data-aos-delay="400">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ecommerce">
+                                <i class="fas fa-tshirt"></i>
+                                <div class="placeholder-text">
+                                    <h5>FashionHub</h5>
+                                    <p>Fashion E-commerce Store</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>FashionHub Store</h5>
+                                    <p class="portfolio-category">E-commerce • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">WooCommerce</span>
+                                        <span class="tech-tag">Size Guide</span>
+                                        <span class="tech-tag">Wishlist</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="fashionhub">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>FashionHub Store</h6>
+                            <span class="portfolio-category">Fashion E-commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="corporate wordpress" data-aos="fade-up" data-aos-delay="500">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder corporate">
+                                <i class="fas fa-hospital"></i>
+                                <div class="placeholder-text">
+                                    <h5>HealthCare Plus</h5>
+                                    <p>Medical Services Website</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>HealthCare Plus</h5>
+                                    <p class="portfolio-category">Healthcare • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">Appointment System</span>
+                                        <span class="tech-tag">Doctor Profiles</span>
+                                        <span class="tech-tag">HIPAA Compliant</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="healthcare">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>HealthCare Plus</h6>
+                            <span class="portfolio-category">Healthcare Website</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="creative wordpress" data-aos="fade-up" data-aos-delay="600">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder creative">
+                                <i class="fas fa-camera"></i>
+                                <div class="placeholder-text">
+                                    <h5>PhotoPro</h5>
+                                    <p>Photography Portfolio</p>
+                                </div>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <h5>PhotoPro Studio</h5>
+                                    <p class="portfolio-category">Photography • WordPress</p>
+                                    <div class="portfolio-tech">
+                                        <span class="tech-tag">Image Gallery</span>
+                                        <span class="tech-tag">Lightbox</span>
+                                        <span class="tech-tag">Booking System</span>
+                                    </div>
+                                    <div class="portfolio-buttons">
+                                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="photopro">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <a href="#" class="btn btn-sm btn-outline-light" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i> Live Demo
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h6>PhotoPro Studio</h6>
+                            <span class="portfolio-category">Photography Portfolio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5" data-aos="fade-up">
+                <button class="btn btn-outline-primary btn-lg" id="loadMoreBtn">
+                    <i class="fas fa-plus me-2"></i>Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Statistics -->
+    <section class="portfolio-stats py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="150">0</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="120">0</h3>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="25">0</h3>
+                            <p class="stat-label">Awards Won</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="5">0</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h2 class="cta-title">Ready to Start Your Project?</h2>
+                    <p class="cta-subtitle">
+                        Join our satisfied clients and let us create an amazing 
+                        digital experience for your business.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-rocket me-2"></i>Start Your Project
+                        </a>
+                        <a href="services.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-list me-2"></i>View Services
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="projectModalLabel">Project Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="contact.html" class="btn btn-primary">Start Similar Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h5 class="footer-title">
+                            <i class="fas fa-code me-2"></i>Arodx Agency
+                        </h5>
+                        <p class="footer-description">
+                            Professional WordPress development and digital solutions. 
+                            We create stunning, high-performance websites that drive results.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Services</h6>
+                        <ul class="footer-links">
+                            <li><a href="services.html">WordPress Development</a></li>
+                            <li><a href="services.html">WooCommerce Stores</a></li>
+                            <li><a href="services.html">SEO Optimization</a></li>
+                            <li><a href="services.html">Website Security</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Company</h6>
+                        <ul class="footer-links">
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h6 class="footer-widget-title">Get In Touch</h6>
+                        <div class="contact-info">
+                            <p class="contact-item">
+                                <i class="fas fa-envelope me-2"></i>
+                                info@arodx.com
+                            </p>
+                            <p class="contact-item">
+                                <i class="fas fa-phone me-2"></i>
+                                +1 (555) 123-4567
+                            </p>
+                            <p class="contact-item">
+                                <i class="fas fa-map-marker-alt me-2"></i>
+                                123 Business Ave, City, State 12345
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="footer-copyright">
+                        &copy; 2024 Arodx Agency. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-links-inline">
+                        <a href="#" class="footer-link">Privacy Policy</a>
+                        <a href="#" class="footer-link">Terms of Service</a>
+                        <a href="#" class="footer-link">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Portfolio filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(button => button.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category').includes(filterValue)) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Project modal functionality
+            const projectModal = document.getElementById('projectModal');
+            const modalBody = document.getElementById('modalBody');
+            
+            projectModal.addEventListener('show.bs.modal', function(event) {
+                const button = event.relatedTarget;
+                const project = button.getAttribute('data-project');
+                
+                // Project details data
+                const projectData = {
+                    techstore: {
+                        title: 'TechStore Pro - Electronics E-commerce',
+                        image: '<div class="modal-project-image"><i class="fas fa-shopping-cart"></i><h4>TechStore Pro</h4></div>',
+                        description: 'A comprehensive electronics e-commerce platform built with WooCommerce, featuring advanced product filtering, payment gateway integration, and inventory management system.',
+                        features: ['Custom WooCommerce Development', 'Payment Gateway Integration', 'Advanced Product Filtering', 'Inventory Management', 'Customer Reviews System', 'Mobile-Responsive Design'],
+                        technologies: ['WordPress', 'WooCommerce', 'PHP', 'MySQL', 'JavaScript', 'CSS3'],
+                        duration: '6 weeks',
+                        client: 'TechStore Electronics'
+                    },
+                    financemax: {
+                        title: 'FinanceMax Corporation - Corporate Website',
+                        image: '<div class="modal-project-image"><i class="fas fa-building"></i><h4>FinanceMax</h4></div>',
+                        description: 'Professional corporate website for financial services company with advanced SEO optimization, multi-language support, and secure client portal integration.',
+                        features: ['Custom WordPress Theme', 'Multi-language Support', 'Advanced SEO', 'Client Portal', 'Financial Calculators', 'Security Features'],
+                        technologies: ['WordPress', 'PHP', 'WPML', 'JavaScript', 'Bootstrap', 'MySQL'],
+                        duration: '4 weeks',
+                        client: 'FinanceMax Corporation'
+                    }
+                };
+                
+                const data = projectData[project] || projectData.techstore;
+                
+                modalBody.innerHTML = `
+                    ${data.image}
+                    <div class="project-details">
+                        <p class="project-description">${data.description}</p>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>Key Features:</h6>
+                                <ul class="project-features">
+                                    ${data.features.map(feature => `<li><i class="fas fa-check text-success me-2"></i>${feature}</li>`).join('')}
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>Technologies Used:</h6>
+                                <div class="project-tech">
+                                    ${data.technologies.map(tech => `<span class="badge bg-primary me-1 mb-1">${tech}</span>`).join('')}
+                                </div>
+                                <h6 class="mt-3">Project Duration:</h6>
+                                <p><strong>${data.duration}</strong></p>
+                                <h6>Client:</h6>
+                                <p><strong>${data.client}</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                document.getElementById('projectModalLabel').textContent = data.title;
+            });
+        });
+    </script>
+</body>
+</html>
